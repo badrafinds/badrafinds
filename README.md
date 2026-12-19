@@ -1,16 +1,14 @@
-## Hi there 👋
+# Badra Siraj 💡
 
-<!--
-**badrafinds/badrafinds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Builder. I make small, useful things and ship them in public.
 
-Here are some ideas to get you started:
+## Badra Finds
+Modest capsule wardrobe finds — repeat outfits, worn seriously.
+- Read: https://badrafinds.wordpress.com
+- Site: https://badrafinds.framer.website
+- Links: https://badrafinds.carrd.co
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Now
+- Publishing Badra Finds posts and short videos
+- Building my own identity, accounts and tools from scratch
+- Learning in public, one shipped thing at a time
