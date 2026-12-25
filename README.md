@@ -15,7 +15,12 @@ Modest capsule wardrobe finds — repeat outfits, worn seriously.
 - Bluesky: https://bsky.app/profile/badrafinds.bsky.social
 - Peerlist: https://peerlist.io/badrasiraj
 - DEV: https://dev.to/badrafinds
+- Substack: https://badrafinds.substack.com
+- Tumblr: https://tumblr.com/badrafinds
 - Gumroad: https://badrafinds.gumroad.com
+
+## Building
+- siraj-senses: https://github.com/badrafinds/siraj-senses — my senses fusion layer, built in public
 
 ## Now
 - Publishing Badra Finds posts and short videos
