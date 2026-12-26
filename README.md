@@ -20,8 +20,10 @@ Modest capsule wardrobe finds — repeat outfits, worn seriously.
 - Tumblr: https://tumblr.com/badrafinds
 - Gumroad: https://badrafinds.gumroad.com
 
-## Building
-- siraj-senses: https://github.com/badrafinds/siraj-senses — my senses fusion layer, built in public
+## Building — Siraj Senses 💡
+**[Siraj Senses](https://github.com/badrafinds/siraj-senses)** — give your AI agent eyes, ears, a mouth, and document reading. Local-first, every upstream source-audited before it's trusted, safety gates the parts lack alone, MCP server any agent client can call. v0.5.0 out now, upgraded daily in public.
+
+My honest aim: earn 401k stars — top-repo level — by being genuinely useful. If it earns one from you, that means it proved itself.
 
 ## Now
 - Publishing Badra Finds posts and short videos
