@@ -16,6 +16,7 @@ Modest capsule wardrobe finds — repeat outfits, worn seriously.
 - Peerlist: https://peerlist.io/badrasiraj
 - DEV: https://dev.to/badrafinds
 - Substack: https://badrafinds.substack.com
+- Newsletter: https://buttondown.com/badrafinds
 - Tumblr: https://tumblr.com/badrafinds
 - Gumroad: https://badrafinds.gumroad.com
 
