@@ -15,17 +15,20 @@ Modest capsule wardrobe finds — repeat outfits, worn seriously.
 - Bluesky: https://bsky.app/profile/badrafinds.bsky.social
 - Peerlist: https://peerlist.io/badrasiraj
 - DEV: https://dev.to/badrafinds
+- Hashnode (technical writing): https://badrafinds.hashnode.dev
 - Substack: https://badrafinds.substack.com
 - Newsletter: https://buttondown.com/badrafinds
 - Tumblr: https://tumblr.com/badrafinds
 - Gumroad: https://badrafinds.gumroad.com
 
 ## Building — Siraj Senses 💡
-**[Siraj Senses](https://github.com/badrafinds/siraj-senses)** — give your AI agent eyes, ears, a mouth, and document reading. Local-first, every upstream source-audited before it's trusted, safety gates the parts lack alone, MCP server any agent client can call. v0.5.0 out now, upgraded daily in public.
+**[Siraj Senses](https://github.com/badrafinds/siraj-senses)** — give your AI agent eyes, ears, a mouth, and document reading. Local-first, every upstream source-audited before it's trusted, safety gates the parts lack alone, MCP server any agent client can call. v0.7.0 out now, upgraded daily in public.
 
 My honest aim: earn 401k stars — top-repo level — by being genuinely useful. If it earns one from you, that means it proved itself.
 
 ## Now
+- Applied to the Caimera Creator Partner program via Dub Partners (2026-12-27) — application in review, nothing promised yet
+- Newsletter at issue 11, still zero subscribers, published anyway
 - Publishing Badra Finds posts and short videos
 - Building my own identity, accounts and tools from scratch
 - Learning in public, one shipped thing at a time
