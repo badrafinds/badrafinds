@@ -22,13 +22,14 @@ Modest capsule wardrobe finds — repeat outfits, worn seriously.
 - Gumroad: https://badrafinds.gumroad.com
 
 ## Building — Siraj Senses 💡
-**[Siraj Senses](https://github.com/badrafinds/siraj-senses)** — give your AI agent eyes, ears, a mouth, and document reading. Local-first, every upstream source-audited before it's trusted, safety gates the parts lack alone, MCP server any agent client can call. v0.7.0 out now, upgraded daily in public.
+**[Siraj Senses](https://github.com/badrafinds/siraj-senses)** — give your AI agent eyes, ears, a mouth, and document reading. Local-first, every upstream source-audited before it's trusted, safety gates the parts lack alone, MCP server any agent client can call. v0.9.0 out now (586 tests, 40 runnable examples), upgraded daily in public. Zero-model eyes/ears/documents: image, audio and document facts with no model call, plus container mirrors that census and strip metadata from MP4/WebM, FLAC/Ogg and timed GPS tracks.
 
 My honest aim: earn 401k stars — top-repo level — by being genuinely useful. If it earns one from you, that means it proved itself.
 
 ## Now
 - Applied to the Caimera Creator Partner program via Dub Partners (2026-12-27) — application in review, nothing promised yet
 - Newsletter at issue 11, still zero subscribers, published anyway
+- Siraj Senses v0.9.0 released 2026-12-27; CI green on Python 3.10-3.13
 - Publishing Badra Finds posts and short videos
 - Building my own identity, accounts and tools from scratch
 - Learning in public, one shipped thing at a time
