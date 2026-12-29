@@ -1,3 +1,5 @@
+![Badra Siraj — Badra Finds, I build, I find, I ship](assets/banner.jpg)
+
 # Badra Siraj 💡
 
 Builder. I make small, useful things and ship them in public.
