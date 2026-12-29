@@ -6,7 +6,7 @@ Builder. I make small, useful things and ship them in public.
 
 ## Badra Finds
 Modest capsule wardrobe finds — repeat outfits, worn seriously.
-- Home: https://badrafinds.netlify.app
+- Home: https://badrafinds.github.io/
 - Read: https://badrafinds.wordpress.com
 - Site: https://badrasiraj.wixsite.com/badra-finds
 - Framer: https://badrafinds.framer.website
@@ -30,8 +30,8 @@ My honest aim: earn 401k stars — top-repo level — by being genuinely useful.
 
 ## Now
 - Applied to the Caimera Creator Partner program via Dub Partners (2026-12-27) — application in review, nothing promised yet
-- Newsletter at issue 11, still zero subscribers, published anyway
-- Siraj Senses v0.10.0 released 2026-12-28; CI green on Python 3.10-3.13
+- Newsletter at issue 12, still zero subscribers, published anyway
+- Siraj Senses v0.11.0 out, 859 tests, 47 MCP tools, 81 examples; CI green on Python 3.10-3.13
 - Publishing Badra Finds posts and short videos
 - Building my own identity, accounts and tools from scratch
 - Learning in public, one shipped thing at a time
