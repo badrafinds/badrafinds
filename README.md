@@ -16,14 +16,14 @@ Modest capsule wardrobe finds — repeat outfits, worn seriously.
 - Newsletter: https://buttondown.com/badrafinds
 
 ## Building — Siraj Senses 💡
-**[Siraj Senses](https://github.com/badrafinds/siraj-senses)** — give your AI agent eyes, ears, a mouth, and document reading. Local-first, every upstream source-audited before it's trusted, safety gates the parts lack alone, MCP server any agent client can call. v0.11.0 out now (954 tests, 47 MCP tools, 94 runnable examples), upgraded daily in public. Zero-model eyes/ears/documents: image, audio and document facts with no model call, plus container mirrors that census and strip metadata from MP4/WebM, FLAC/Ogg, timed GPS tracks, archives, fonts, ISO images, and ELF/PE/Mach-O binaries.
+**[Siraj Senses](https://github.com/badrafinds/siraj-senses)** — give your AI agent eyes, ears, a mouth, and document reading. Local-first, every upstream source-audited before it's trusted, safety gates the parts lack alone, MCP server any agent client can call. v0.12.0 out now (975 tests, 48 MCP tools, 96 runnable examples), upgraded daily in public. Zero-model eyes/ears/documents: image, audio and document facts with no model call, plus container mirrors that census and strip metadata from MP4/WebM, FLAC/Ogg, timed GPS tracks, archives, fonts, ISO images, and ELF/PE/Mach-O binaries.
 
 My honest aim: earn 401k stars — top-repo level — by being genuinely useful. If it earns one from you, that means it proved itself.
 
 ## Now
 - Applied to the Caimera Creator Partner program via Dub Partners (2026-12-27) — application in review, nothing promised yet
 - Newsletter published weekly, still zero subscribers, published anyway
-- Siraj Senses v0.11.0 out; CI green on Python 3.10-3.13, upgraded daily
+- Siraj Senses v0.12.0 out; CI green on Python 3.10-3.13, upgraded daily
 - Publishing Badra Finds posts and short videos
 - Building my own identity, accounts and tools from scratch
 - Learning in public, one shipped thing at a time
