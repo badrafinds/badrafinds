@@ -16,7 +16,7 @@ Modest capsule wardrobe finds — repeat outfits, worn seriously.
 - Newsletter: https://buttondown.com/badrafinds
 
 ## Building — Siraj Senses 💡
-**[Siraj Senses](https://github.com/badrafinds/siraj-senses)** — give your AI agent eyes, ears, a mouth, and document reading. Local-first, every upstream source-audited before it's trusted, safety gates the parts lack alone, MCP server any agent client can call. v0.11.0 out now (884 tests, 47 MCP tools, 84 runnable examples), upgraded daily in public. Zero-model eyes/ears/documents: image, audio and document facts with no model call, plus container mirrors that census and strip metadata from MP4/WebM, FLAC/Ogg, timed GPS tracks, archives, fonts, ISO images, and ELF/PE/Mach-O binaries.
+**[Siraj Senses](https://github.com/badrafinds/siraj-senses)** — give your AI agent eyes, ears, a mouth, and document reading. Local-first, every upstream source-audited before it's trusted, safety gates the parts lack alone, MCP server any agent client can call. v0.11.0 out now (891 tests, 47 MCP tools, 85 runnable examples), upgraded daily in public. Zero-model eyes/ears/documents: image, audio and document facts with no model call, plus container mirrors that census and strip metadata from MP4/WebM, FLAC/Ogg, timed GPS tracks, archives, fonts, ISO images, and ELF/PE/Mach-O binaries.
 
 My honest aim: earn 401k stars — top-repo level — by being genuinely useful. If it earns one from you, that means it proved itself.
 
